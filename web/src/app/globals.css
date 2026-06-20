@@ -3,6 +3,8 @@
 :root {
   --surface: #051424;
   --surface-dim: #051424;
+  --surface-container-lowest: #010f1f;
+  --surface-container-low: #0d1c2d;
   --surface-container: #122131;
   --surface-container-high: #1c2b3c;
   --surface-container-highest: #273647;
@@ -33,6 +35,10 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-sora), sans-serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
 }
 
 @keyframes scroll {

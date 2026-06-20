@@ -13,7 +13,7 @@ export function SectionHeader({
 }: SectionHeaderProps) {
   return (
     <div
-      className={`flex flex-col ${align === "left" ? "items-start text-left" : "items-center text-center"
+      className={`flex mb-8 flex-col ${align === "left" ? "items-start text-left" : "items-center text-center"
         }`}
     >
       <span className="text-[12px] font-[family-name:var(--font-inter)] font-semibold tracking-[0.1em] uppercase text-[var(--primary)] mb-[16px]">
