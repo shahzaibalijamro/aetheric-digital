@@ -7,7 +7,7 @@
 
 export function Stats() {
   return (
-    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
+    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-[32px] text-center">
         {stats.map((stat) => (
           <div key={stat.label}>

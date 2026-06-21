@@ -11,7 +11,7 @@ type FAQProps = {
 
 export function FAQ({ heading, items }: FAQProps) {
   return (
-    <section className="max-w-[896px] mx-auto px-[24px] md:px-[80px] py-[48px]">
+    <section className="max-w-[896px] mx-auto px-[24px] md:px-[40px] py-[48px]">
       <h2 className="text-[32px] font-[family-name:var(--font-sora)] font-semibold leading-[1.3] text-[var(--on-surface)] mb-[48px] text-center">
         {heading}
       </h2>

@@ -42,7 +42,7 @@ const steps = [
 export function Process() {
   return (
     <section id="process" className="py-[48px] bg-[rgba(13,28,45,0.5)]">
-      <div className="max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
+      <div className="max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
         <SectionHeader
           label="OUR METHODOLOGY"
           title="Transparent Development Cycle"
@@ -55,8 +55,8 @@ export function Process() {
               <div key={step.number} className="relative z-10 text-center lg:text-left">
                 <div
                   className={`w-[48px] h-[48px] rounded-full flex items-center justify-center font-bold mb-[16px] mx-auto lg:mx-0 shadow-lg text-[16px] font-[family-name:var(--font-sora)] ${step.highlighted
-                      ? "bg-gradient-to-r from-[#2e5bff] to-[#571bc1] text-white"
-                      : "bg-[var(--surface-container-highest)] border border-[var(--primary)] text-[var(--primary)]"
+                    ? "bg-gradient-to-r from-[#2e5bff] to-[#571bc1] text-white"
+                    : "bg-[var(--surface-container-highest)] border border-[var(--primary)] text-[var(--primary)]"
                     }`}
                 >
                   {step.number}

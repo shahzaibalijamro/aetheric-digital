@@ -45,7 +45,7 @@ export function AboutContent() {
       <TrustedBy logos={aboutLogos} />
 
       {/* Our Story Bento */}
-      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[80px] py-[48px]">
+      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[40px] py-[48px]">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-[24px]">
           <Card hover={false} className="md:col-span-8 p-[32px] flex flex-col justify-end min-h-[400px] relative overflow-hidden group">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -85,7 +85,7 @@ export function AboutContent() {
 
       {/* Core Values */}
       <section className="py-[48px] bg-[var(--surface-container-low)]">
-        <div className="max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
+        <div className="max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
           <div className="text-center mb-[48px]">
             <h2 className="text-[32px] font-[family-name:var(--font-sora)] font-semibold leading-[1.3] text-[var(--on-surface)] mb-[8px]">
               Driven by Principles
@@ -98,9 +98,8 @@ export function AboutContent() {
             {values.map((v) => (
               <div
                 key={v.num}
-                className={`p-[24px] rounded-[16px] bg-[rgba(15,23,42,0.6)] backdrop-blur-[12px] border border-[var(--outline-variant)] border-l-[4px] group hover:border-[rgba(184,195,255,0.3)] transition-colors ${
-                  v.color === "primary" ? "border-l-[var(--primary)]" : "border-l-[var(--secondary)]"
-                }`}
+                className={`p-[24px] rounded-[16px] bg-[rgba(15,23,42,0.6)] backdrop-blur-[12px] border border-[var(--outline-variant)] border-l-[4px] group hover:border-[rgba(184,195,255,0.3)] transition-colors ${v.color === "primary" ? "border-l-[var(--primary)]" : "border-l-[var(--secondary)]"
+                  }`}
               >
                 <div className="text-[24px] font-[family-name:var(--font-sora)] font-semibold text-[var(--on-surface)] mb-[4px]">
                   {v.num}. {v.title}
@@ -115,8 +114,8 @@ export function AboutContent() {
       </section>
 
       {/* Leadership */}
-      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[80px] py-[48px]">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-[48px] gap-[24px]">
+      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[40px] py-[48px]">
+        <div className="flex flex-col md:flex-row justify-between items-center md:items-end mb-[48px] gap-[24px]">
           <div className="max-w-[672px]">
             <h2 className="text-[32px] font-[family-name:var(--font-sora)] font-semibold leading-[1.3] text-[var(--on-surface)] mb-[8px]">
               The Minds Behind the Machine
@@ -130,7 +129,7 @@ export function AboutContent() {
           </Button>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-[32px]">
+        <div className="grid text-center md:text-left grid-cols-1 md:grid-cols-3 gap-[32px]">
           {team.map((member) => (
             <div key={member.name} className="group">
               <div className="aspect-[4/5] rounded-[16px] mb-[16px] overflow-hidden relative">
@@ -145,9 +144,8 @@ export function AboutContent() {
               <h4 className="text-[24px] font-[family-name:var(--font-sora)] font-semibold leading-[1.4] text-[var(--on-surface)]">
                 {member.name}
               </h4>
-              <p className={`text-[12px] font-[family-name:var(--font-inter)] font-semibold tracking-[0.1em] uppercase ${
-                member.color === "primary" ? "text-[var(--primary)]" : "text-[var(--secondary)]"
-              }`}>
+              <p className={`text-[12px] font-[family-name:var(--font-inter)] font-semibold tracking-[0.1em] uppercase ${member.color === "primary" ? "text-[var(--primary)]" : "text-[var(--secondary)]"
+                }`}>
                 {member.role}
               </p>
             </div>
@@ -157,7 +155,7 @@ export function AboutContent() {
 
       {/* Methodology Timeline */}
       <section className="py-[48px] bg-[var(--surface-container)]">
-        <div className="max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
+        <div className="max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
           <div className="text-center mb-[48px]">
             <span className="text-[12px] font-[family-name:var(--font-inter)] font-semibold tracking-[0.1em] uppercase text-[var(--secondary)] mb-[16px] block">
               The Blueprint
@@ -171,13 +169,11 @@ export function AboutContent() {
             {steps.map((s) => (
               <div key={s.step} className="relative pl-[24px] border-l border-[var(--outline-variant)] pb-[24px]">
                 <div
-                  className={`absolute -left-[5px] top-0 w-[9px] h-[9px] rounded-full shadow-[0_0_10px_rgba(46,91,255,0.8)] ${
-                    s.color === "primary" ? "bg-[var(--primary)]" : "bg-[var(--secondary)]"
-                  }`}
+                  className={`absolute -left-[5px] top-0 w-[9px] h-[9px] rounded-full shadow-[0_0_10px_rgba(46,91,255,0.8)] ${s.color === "primary" ? "bg-[var(--primary)]" : "bg-[var(--secondary)]"
+                    }`}
                 />
-                <span className={`text-[12px] font-[family-name:var(--font-inter)] font-semibold tracking-[0.1em] uppercase block mb-[4px] ${
-                  s.color === "primary" ? "text-[var(--primary)]" : "text-[var(--secondary)]"
-                }`}>
+                <span className={`text-[12px] font-[family-name:var(--font-inter)] font-semibold tracking-[0.1em] uppercase block mb-[4px] ${s.color === "primary" ? "text-[var(--primary)]" : "text-[var(--secondary)]"
+                  }`}>
                   Step {s.step}
                 </span>
                 <h4 className="text-[24px] font-[family-name:var(--font-sora)] font-semibold leading-[1.4] text-[var(--on-surface)] mb-[8px]">

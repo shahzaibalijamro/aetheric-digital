@@ -31,7 +31,7 @@
   ];
 
   return (
-    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
+    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
       <div className="text-center mb-[48px]">
         <h2 className="text-[32px] md:text-[40px] font-[family-name:var(--font-sora)] font-bold leading-[1.2] text-[var(--on-surface)]">
           Why Clients Choose Aetheric
@@ -44,11 +44,10 @@
             className="p-[24px] border border-[rgba(67,70,86,0.2)] rounded-[12px] hover:bg-[rgba(255,255,255,0.05)] transition-all"
           >
             <span
-              className={`text-[32px] mb-[16px] block ${
-                reason.color === "primary"
+              className={`text-[32px] mb-[16px] block ${reason.color === "primary"
                   ? "text-[var(--primary)]"
                   : "text-[var(--secondary)]"
-              }`}
+                }`}
             >
               {reason.icon}
             </span>

@@ -29,7 +29,7 @@ export function Navbar() {
         : "bg-transparent"
         }`}
     >
-      <div className="max-w-[1320px] mx-auto px-[24px] md:px-[80px] h-[80px] flex items-center justify-between">
+      <div className="max-w-[1320px] mx-auto px-[24px] md:px-[40px] h-[80px] flex items-center justify-between">
         <Link href="/" className="flex items-center gap-[8px]">
           <div className="w-[32px] h-[32px] rounded-[8px] bg-gradient-to-r from-[#2e5bff] to-[#571bc1] flex items-center justify-center">
             <span className="text-white font-[family-name:var(--font-sora)] font-bold text-[16px]">A</span>

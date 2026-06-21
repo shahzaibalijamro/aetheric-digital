@@ -78,7 +78,7 @@ export function PortfolioContent() {
       : caseStudies.filter((cs) => cs.tag === activeFilter);
 
   return (
-    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
+    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
       <SectionHeader
         label="Our Work"
         title="Featured Case Studies"
@@ -92,8 +92,8 @@ export function PortfolioContent() {
             key={cat}
             onClick={() => setActiveFilter(cat)}
             className={`px-[24px] py-[8px] rounded-full text-[14px] font-[family-name:var(--font-inter)] font-bold transition-all ${activeFilter === cat
-                ? "bg-[var(--primary)] text-[var(--on-primary)]"
-                : "bg-[var(--surface-container-high)] text-[var(--on-surface-variant)] hover:text-[var(--primary)]"
+              ? "bg-[var(--primary)] text-[var(--on-primary)]"
+              : "bg-[var(--surface-container-high)] text-[var(--on-surface-variant)] hover:text-[var(--primary)]"
               }`}
           >
             {cat}

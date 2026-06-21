@@ -2,7 +2,7 @@
 
 export function CTA() {
   return (
-    <section className="py-[48px] px-[24px] md:px-[80px]">
+    <section className="py-[48px] px-[24px] md:px-[40px]">
       <div className="max-w-[1320px] mx-auto bg-[rgba(15,23,42,0.6)] backdrop-blur-[12px] border border-[var(--outline-variant)] rounded-[16px] p-[48px] text-center relative overflow-hidden">
         <div className="absolute -top-[96px] -right-[96px] w-[256px] h-[256px] bg-[rgba(46,91,255,0.15)] rounded-full blur-[80px] pointer-events-none" />
         <div className="absolute -bottom-[96px] -left-[96px] w-[256px] h-[256px] bg-[rgba(87,27,193,0.15)] rounded-full blur-[80px] pointer-events-none" />

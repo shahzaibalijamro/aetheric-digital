@@ -15,7 +15,7 @@ const companyLinks = [
 ];
 
 const legalLinks = [
-  { label: "Privacy Policy", href: "/privacy" },
+  { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Terms & Conditions", href: "/terms-and-conditions" },
   { label: "Cookie Policy", href: "/cookies" },
 ];
@@ -23,9 +23,9 @@ const legalLinks = [
 export function Footer() {
   return (
     <footer className="bg-[var(--surface)] border-t border-[var(--outline-variant)]">
-      <div className="max-w-[1320px] mx-auto px-[24px] md:px-[80px] py-[64px] grid grid-cols-1 md:grid-cols-4 gap-[48px]">
+      <div className="max-w-[1320px] mx-auto text-center px-[24px] md:px-[40px] py-[64px] grid grid-cols-1 md:grid-cols-4 gap-[48px]">
         {/* Brand */}
-        <div className="flex flex-col gap-[16px]">
+        <div className="flex flex-col gap-[16px] items-center">
           <Link href="/" className="flex items-center gap-[8px]">
             <div className="w-[32px] h-[32px] rounded-[8px] bg-gradient-to-r from-[#2e5bff] to-[#571bc1] flex items-center justify-center">
               <span className="text-white font-[family-name:var(--font-sora)] font-bold text-[16px]">A</span>
@@ -103,7 +103,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-[rgba(67,70,86,0.1)]">
-        <div className="max-w-[1320px] mx-auto px-[24px] md:px-[80px] py-[16px] flex flex-col md:flex-row justify-between items-center gap-[16px]">
+        <div className="max-w-[1320px] mx-auto px-[24px] md:px-[40px] py-[16px] flex flex-col md:flex-row justify-between items-center gap-[16px]">
           <div className="text-[14px] font-[family-name:var(--font-inter)] text-[var(--on-surface-variant)]">
             &copy; {new Date().getFullYear()} Aetheric Digital Agency. All rights reserved.
           </div>

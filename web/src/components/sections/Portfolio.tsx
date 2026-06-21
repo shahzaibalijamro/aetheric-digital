@@ -27,8 +27,8 @@ const projects = [
 
 export function Portfolio() {
   return (
-    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
-      <div className="flex flex-col md:flex-row justify-between items-center gap-[16px]">
+    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
+      <div className="flex flex-col md:flex-row justify-between mb-8 md:mb-0 items-center md:gap-[16px]">
         <div>
           <SectionHeader
             label="SELECTED WORK"

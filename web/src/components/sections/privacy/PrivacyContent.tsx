@@ -2,7 +2,7 @@
 
 export function PrivacyContent() {
   return (
-    <section className="max-w-[896px] mx-auto px-[24px] md:px-[80px]">
+    <section className="max-w-[896px] mx-auto px-[24px] md:px-[40px]">
       <Card hover={false} className="p-[32px] md:p-[48px]">
         {/* Last Updated */}
         <div className="mb-[48px] border-b border-[var(--outline-variant)] pb-[24px]">

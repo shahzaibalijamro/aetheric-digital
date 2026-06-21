@@ -7,7 +7,7 @@ export function Hero() {
       {/* Background glow */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-gradient-to-r from-[#2e5bff]/20 to-[#571bc1]/20 rounded-full blur-[120px] pointer-events-none" />
 
-      <div className="relative z-10 max-w-[1320px] mx-auto px-[24px] md:px-[80px] text-center">
+      <div className="relative z-10 max-w-[1320px] mx-auto px-[24px] md:px-[40px] text-center">
         <div className="flex items-center justify-center mb-[16px] gap-[8px]">
           <Pulse />
           <span className="text-[12px] font-[family-name:var(--font-inter)] font-semibold tracking-[0.1em] uppercase text-[var(--primary)]">

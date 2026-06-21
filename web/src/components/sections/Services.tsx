@@ -49,7 +49,7 @@ const services = [
 
 export function Services() {
   return (
-    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
+    <section className="py-[48px] max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
       <SectionHeader
         label="WHAT WE DO"
         title="Full-Spectrum Digital Services"
@@ -59,11 +59,10 @@ export function Services() {
         {services.map((service) => (
           <Card key={service.title} className="p-[32px] group">
             <div
-              className={`w-[48px] h-[48px] rounded-[8px] flex items-center justify-center mb-[24px] ${
-                service.color === "primary"
+              className={`w-[48px] h-[48px] rounded-[8px] flex items-center justify-center mb-[24px] ${service.color === "primary"
                   ? "bg-[rgba(46,91,255,0.1)]"
                   : "bg-[rgba(87,27,193,0.1)]"
-              }`}
+                }`}
             >
               <span className="text-[24px]">{service.icon}</span>
             </div>

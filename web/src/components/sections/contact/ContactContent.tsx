@@ -26,7 +26,7 @@ export function ContactContent() {
     <>
       <TrustedBy logos={contactLogos} />
 
-      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[80px] py-[48px] grid grid-cols-1 md:grid-cols-3 gap-[32px]">
+      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[40px] py-[48px] grid grid-cols-1 md:grid-cols-3 gap-[32px]">
         <Card hover={false} className="p-[32px] group">
           <div className="w-[48px] h-[48px] rounded-[8px] bg-[rgba(46,91,255,0.2)] flex items-center justify-center mb-[24px] group-hover:bg-[rgba(46,91,255,0.4)] transition-colors">
             <span className="material-symbols-outlined text-[var(--primary)] text-[24px]">mail</span>
@@ -53,7 +53,7 @@ export function ContactContent() {
         </Card>
       </section>
 
-      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[80px] py-[48px]" id="contact-form">
+      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[40px] py-[48px]" id="contact-form">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-[48px] items-start">
           <div>
             <h2 className="text-[32px] font-[family-name:var(--font-sora)] font-semibold leading-[1.3] text-[var(--on-surface)] mb-[24px]">Initiate Project</h2>
@@ -102,7 +102,7 @@ export function ContactContent() {
         </div>
       </section>
 
-      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[80px] py-[48px]">
+      <section className="max-w-[1320px] mx-auto px-[24px] md:px-[40px] py-[48px]">
         <h2 className="text-[32px] font-[family-name:var(--font-sora)] font-semibold leading-[1.3] text-[var(--on-surface)] mb-[32px] text-center">Global Offices</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-[24px]">
           {[{ label: "Headquarters", city: "New York" }, { label: "Europe Hub", city: "London" }, { label: "Asia-Pacific", city: "Tokyo" }].map((office) => (

@@ -3,7 +3,7 @@
 export function TermsContent() {
   return (
     <>
-      <section className="max-w-[896px] mx-auto px-[24px] md:px-[80px]">
+      <section className="max-w-[896px] mx-auto px-[24px] md:px-[40px]">
         <Card hover={false} className="p-[32px] space-y-[48px]">
           {/* Section 01 */}
           <div className="space-y-[16px]">

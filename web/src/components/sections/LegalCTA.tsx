@@ -16,7 +16,7 @@ export function LegalCTA({
   buttonHref = "/contact",
 }: LegalCTAProps) {
   return (
-    <section className="py-[48px] px-[24px] md:px-[80px]">
+    <section className="py-[48px] px-[24px] md:px-[40px]">
       <div className="max-w-[1320px] mx-auto bg-[rgba(15,23,42,0.6)] backdrop-blur-[12px] border border-[rgba(184,195,255,0.2)] rounded-[16px] p-[48px] text-center relative overflow-hidden">
         {/* Icon watermark */}
         <div className="absolute top-0 right-0 p-[32px] opacity-10 pointer-events-none">

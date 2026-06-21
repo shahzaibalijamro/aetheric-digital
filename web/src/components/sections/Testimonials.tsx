@@ -30,7 +30,7 @@ const testimonials = [
 export function Testimonials() {
   return (
     <section id="testimonials" className="py-[48px] bg-[var(--surface-dim)]">
-      <div className="max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
+      <div className="max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
         <div className="text-center mb-[48px]">
           <h2 className="text-[32px] md:text-[40px] font-[family-name:var(--font-sora)] font-bold leading-[1.2] text-[var(--on-surface)]">
             Client Voices

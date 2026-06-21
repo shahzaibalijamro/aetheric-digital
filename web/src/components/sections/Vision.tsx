@@ -3,7 +3,7 @@
 export function Vision() {
   return (
     <section className="py-[48px] bg-[var(--surface-dim)] overflow-hidden">
-      <div className="max-w-[896px] mx-auto px-[24px] md:px-[80px] text-center">
+      <div className="max-w-[896px] mx-auto px-[24px] md:px-[40px] text-center">
         <SectionHeader
           label="OUR VISION"
           title="Engineered for Excellence, Designed for Humans"

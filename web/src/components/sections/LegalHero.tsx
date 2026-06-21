@@ -14,7 +14,7 @@ export function LegalHero({
   children,
 }: LegalHeroProps) {
   return (
-    <section className="relative pt-[120px] pb-[48px] text-center max-w-[1320px] mx-auto px-[24px] md:px-[80px]">
+    <section className="relative pt-[120px] pb-[48px] text-center max-w-[1320px] mx-auto px-[24px] md:px-[40px]">
       {/* Atmospheric Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[rgba(46,91,255,0.1)] blur-[120px] rounded-full pointer-events-none" />
 
